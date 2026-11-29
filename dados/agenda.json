@@ -90,24 +90,6 @@
     "materia": "2026-11-19-2318-natal-imperial-2026-em-petropolis-comeca-em-novembro"
   },
   {
-    "nome": "Clássicos Encantados de Natal – O Musical",
-    "data_inicio": "2026-11-28",
-    "data_fim": "2026-11-28",
-    "horario": "15h",
-    "local": "Teatro Imperial",
-    "gratuito": "nao_informado",
-    "materia": "2026-11-15-0823-teatro-imperial-tem-programacao-especial-de-natal-em-petropolis"
-  },
-  {
-    "nome": "Amazing Tenors Christmas Concert – Especial de Natal",
-    "data_inicio": "2026-11-28",
-    "data_fim": "2026-11-28",
-    "horario": "20h",
-    "local": "Teatro Imperial",
-    "gratuito": "nao_informado",
-    "materia": "2026-11-15-0823-teatro-imperial-tem-programacao-especial-de-natal-em-petropolis"
-  },
-  {
     "nome": "2ª Edição do Multi Festival",
     "data_inicio": "2026-11-28",
     "data_fim": "2026-11-29",
@@ -117,15 +99,6 @@
     "materia": "2026-11-19-0714-confira-a-programacao-cultural-e-os-eventos-em-petropolis"
   },
   {
-    "nome": "Multi Festival - Sábado",
-    "data_inicio": "2026-11-28",
-    "data_fim": "2026-11-28",
-    "horario": "13:00",
-    "local": "Shopping Vilarejo - Estrada União e Indústria, 10.035, Itaipava",
-    "gratuito": "sim",
-    "materia": "2026-11-25-1614-multi-festival-chega-a-itaipava-com-shows-gratuitos-e-workshops"
-  },
-  {
     "nome": "Multi Festival em Itaipava",
     "data_inicio": "2026-11-28",
     "data_fim": "2026-11-29",
@@ -133,24 +106,6 @@
     "local": "Shopping Vilarejo",
     "gratuito": "sim",
     "materia": "2026-11-27-1555-o-que-fazer-no-fim-de-semana-em-petropolis-confira-as-atracoes-da-serr"
-  },
-  {
-    "nome": "Itaipava World Jazz Fest - Manuel de Oliveira",
-    "data_inicio": "2026-11-28",
-    "data_fim": "2026-11-28",
-    "horario": "21h",
-    "local": "Soberano Jazz Club",
-    "gratuito": "nao_informado",
-    "materia": "2026-11-27-1555-o-que-fazer-no-fim-de-semana-em-petropolis-confira-as-atracoes-da-serr"
-  },
-  {
-    "nome": "Campanha de Vacinação Antirrábica - 5ª Etapa",
-    "data_inicio": "2026-11-28",
-    "data_fim": "2026-11-28",
-    "horario": "",
-    "local": "Centro, Cascatinha, Itamarati, Floresta, Caxambu, Morin e Alto da Serra",
-    "gratuito": "sim",
-    "materia": "2026-11-27-1555-petropolis-realiza-nova-etapa-de-vacinacao-antirrabica-para-caes-e-gat"
   },
   {
     "nome": "Multi Festival - Domingo",
