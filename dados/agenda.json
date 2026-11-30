@@ -63,15 +63,6 @@
     "materia": "2026-11-26-1558-cine-show-petropolis-tem-8-filmes-em-cartaz-nesta-semana"
   },
   {
-    "nome": "Festival de Cinema de Petrópolis e Itaipava",
-    "data_inicio": "2026-11-26",
-    "data_fim": "2026-11-29",
-    "horario": "",
-    "local": "Praça da Liberdade e Shopping Estação Locanda",
-    "gratuito": "sim",
-    "materia": "2026-11-27-1555-o-que-fazer-no-fim-de-semana-em-petropolis-confira-as-atracoes-da-serr"
-  },
-  {
     "nome": "Natal Imperial",
     "data_inicio": "2026-11-27",
     "data_fim": "2027-01-04",
@@ -88,51 +79,6 @@
     "local": "Palácio de Cristal",
     "gratuito": "sim",
     "materia": "2026-11-19-2318-natal-imperial-2026-em-petropolis-comeca-em-novembro"
-  },
-  {
-    "nome": "2ª Edição do Multi Festival",
-    "data_inicio": "2026-11-28",
-    "data_fim": "2026-11-29",
-    "horario": "",
-    "local": "Shopping Vilarejo, Estrada União e Indústria, 10.035, Itaipava",
-    "gratuito": "nao_informado",
-    "materia": "2026-11-19-0714-confira-a-programacao-cultural-e-os-eventos-em-petropolis"
-  },
-  {
-    "nome": "Multi Festival em Itaipava",
-    "data_inicio": "2026-11-28",
-    "data_fim": "2026-11-29",
-    "horario": "",
-    "local": "Shopping Vilarejo",
-    "gratuito": "sim",
-    "materia": "2026-11-27-1555-o-que-fazer-no-fim-de-semana-em-petropolis-confira-as-atracoes-da-serr"
-  },
-  {
-    "nome": "Multi Festival - Domingo",
-    "data_inicio": "2026-11-29",
-    "data_fim": "2026-11-29",
-    "horario": "13:00",
-    "local": "Shopping Vilarejo - Estrada União e Indústria, 10.035, Itaipava",
-    "gratuito": "sim",
-    "materia": "2026-11-25-1614-multi-festival-chega-a-itaipava-com-shows-gratuitos-e-workshops"
-  },
-  {
-    "nome": "Feira da 16 - Edição Black Friday",
-    "data_inicio": "2026-11-29",
-    "data_fim": "2026-11-29",
-    "horario": "10h às 17h",
-    "local": "Rua 16 de Março",
-    "gratuito": "sim",
-    "materia": "2026-11-26-0032-feira-da-16-tem-edicao-especial-de-black-friday-neste-domingo"
-  },
-  {
-    "nome": "Caravana de Natal da Coca-Cola",
-    "data_inicio": "2026-11-29",
-    "data_fim": "2026-11-29",
-    "horario": "19:00",
-    "local": "Quitandinha, Centro e Bingen",
-    "gratuito": "sim",
-    "materia": "2026-11-28-0017-caravana-de-natal-da-coca-cola-passa-por-petropolis-neste-domingo"
   },
   {
     "nome": "Final do Desafio dos Chefs - Petrópolis Gourmet",
