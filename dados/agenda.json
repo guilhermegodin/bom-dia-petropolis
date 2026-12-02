@@ -1,14 +1,5 @@
 [
   {
-    "nome": "Espetáculo Som e Luz no Museu Imperial",
-    "data_inicio": "2026-11-05",
-    "data_fim": "2026-11-30",
-    "horario": "19:00",
-    "local": "Museu Imperial – Rua da Imperatriz, 220, Centro",
-    "gratuito": "nao",
-    "materia": "2026-11-15-1057-espetaculo-som-e-luz-retorna-aos-jardins-do-museu-imperial-em-petropol"
-  },
-  {
     "nome": "1º Itaipava World Jazz Fest",
     "data_inicio": "2026-11-12",
     "data_fim": "2026-12-05",
@@ -81,13 +72,13 @@
     "materia": "2026-11-19-2318-natal-imperial-2026-em-petropolis-comeca-em-novembro"
   },
   {
-    "nome": "Final do Desafio dos Chefs - Petrópolis Gourmet",
-    "data_inicio": "2026-12-01",
-    "data_fim": "2026-12-01",
-    "horario": "",
-    "local": "Petrópolis",
+    "nome": "Posse do novo diretor do LNCC",
+    "data_inicio": "2026-12-02",
+    "data_fim": "2026-12-02",
+    "horario": "11h",
+    "local": "Sede do LNCC, Petrópolis (RJ)",
     "gratuito": "nao_informado",
-    "materia": "2026-11-28-1430-finalistas-do-desafio-dos-chefs-do-petropolis-gourmet-sao-definidos"
+    "materia": "2026-12-02-0351-lncc-em-petropolis-empossa-novo-diretor-nesta-quarta-feira"
   },
   {
     "nome": "Concerto Natalino",
