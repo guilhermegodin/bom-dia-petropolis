@@ -45,15 +45,6 @@
     "materia": "2026-11-26-0032-inscricoes-abertas-para-a-liga-petropolitana-de-futevolei"
   },
   {
-    "nome": "Cine Show Petrópolis - Filmes em cartaz",
-    "data_inicio": "2026-11-26",
-    "data_fim": "2026-12-02",
-    "horario": "",
-    "local": "Cine Show Petrópolis",
-    "gratuito": "nao",
-    "materia": "2026-11-26-1558-cine-show-petropolis-tem-8-filmes-em-cartaz-nesta-semana"
-  },
-  {
     "nome": "Natal Imperial",
     "data_inicio": "2026-11-27",
     "data_fim": "2027-01-04",
@@ -70,15 +61,6 @@
     "local": "Palácio de Cristal",
     "gratuito": "sim",
     "materia": "2026-11-19-2318-natal-imperial-2026-em-petropolis-comeca-em-novembro"
-  },
-  {
-    "nome": "Posse do novo diretor do LNCC",
-    "data_inicio": "2026-12-02",
-    "data_fim": "2026-12-02",
-    "horario": "11h",
-    "local": "Sede do LNCC, Petrópolis (RJ)",
-    "gratuito": "nao_informado",
-    "materia": "2026-12-02-0351-lncc-em-petropolis-empossa-novo-diretor-nesta-quarta-feira"
   },
   {
     "nome": "Concerto Natalino",
@@ -106,6 +88,24 @@
     "local": "Teatro Imperial",
     "gratuito": "nao_informado",
     "materia": "2026-11-27-1555-o-que-fazer-no-fim-de-semana-em-petropolis-confira-as-atracoes-da-serr"
+  },
+  {
+    "nome": "Chegada do Papai e da Mamãe Noel",
+    "data_inicio": "2026-12-05",
+    "data_fim": "2026-12-05",
+    "horario": "14:30",
+    "local": "Rua 16 de Março",
+    "gratuito": "sim",
+    "materia": "2026-12-03-0828-rua-16-de-marco-tem-chegada-do-papai-noel-e-feira-da-16-neste-fim-de-s"
+  },
+  {
+    "nome": "Feira da 16: Natal Encantado",
+    "data_inicio": "2026-12-06",
+    "data_fim": "2026-12-06",
+    "horario": "10:00 às 17:00",
+    "local": "Rua 16 de Março",
+    "gratuito": "sim",
+    "materia": "2026-12-03-0828-rua-16-de-marco-tem-chegada-do-papai-noel-e-feira-da-16-neste-fim-de-s"
   },
   {
     "nome": "Encerramento da temporada esportiva em Copacabana",
