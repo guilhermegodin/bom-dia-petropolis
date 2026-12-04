@@ -27,15 +27,6 @@
     "materia": "2026-11-24-1708-campanha-de-natal-em-petropolis-troca-brinquedos-por-lanche-e-ingresso"
   },
   {
-    "nome": "Atendimento Prefeitura e INSS no Terminal Centro",
-    "data_inicio": "2026-11-25",
-    "data_fim": "2026-12-03",
-    "horario": "09:00 às 13:00",
-    "local": "Terminal Centro",
-    "gratuito": "sim",
-    "materia": "2026-11-25-0109-prefeitura-e-inss-oferecem-atendimento-gratuito-no-terminal-centro"
-  },
-  {
     "nome": "Liga Petropolitana de Futevôlei - Inscrições",
     "data_inicio": "2026-11-26",
     "data_fim": "2026-12-05",
@@ -63,31 +54,22 @@
     "materia": "2026-11-19-2318-natal-imperial-2026-em-petropolis-comeca-em-novembro"
   },
   {
-    "nome": "Concerto Natalino",
+    "nome": "Natal Imperial 2026",
     "data_inicio": "2026-12-03",
-    "data_fim": "2026-12-03",
-    "horario": "20h",
-    "local": "Teatro Imperial",
-    "gratuito": "nao_informado",
-    "materia": "2026-11-15-0823-teatro-imperial-tem-programacao-especial-de-natal-em-petropolis"
-  },
-  {
-    "nome": "I Torneio de Xadrez dos Anos Iniciais de Petrópolis",
-    "data_inicio": "2026-12-03",
-    "data_fim": "2026-12-03",
+    "data_fim": "2027-01-04",
     "horario": "",
-    "local": "Escola Municipal Germano Valente, Morin",
+    "local": "Palácio de Cristal",
     "gratuito": "sim",
-    "materia": "2026-11-26-0032-escola-municipal-germano-valente-recebe-torneio-de-xadrez"
+    "materia": "2026-12-04-0517-fim-de-semana-em-petropolis-tem-jazz-atracoes-de-natal-e-cinema"
   },
   {
-    "nome": "Concerto Natalino do Coral de Petrópolis",
-    "data_inicio": "2026-12-03",
-    "data_fim": "2026-12-03",
-    "horario": "20h",
-    "local": "Teatro Imperial",
+    "nome": "Itaipava World Jazz Fest - Francesca Tandoi (Jazz Contemporâneo)",
+    "data_inicio": "2026-12-04",
+    "data_fim": "2026-12-04",
+    "horario": "21:00",
+    "local": "Soberano Jazz Club, Itaipava",
     "gratuito": "nao_informado",
-    "materia": "2026-11-27-1555-o-que-fazer-no-fim-de-semana-em-petropolis-confira-as-atracoes-da-serr"
+    "materia": "2026-12-04-0517-fim-de-semana-em-petropolis-tem-jazz-atracoes-de-natal-e-cinema"
   },
   {
     "nome": "Chegada do Papai e da Mamãe Noel",
@@ -97,6 +79,24 @@
     "local": "Rua 16 de Março",
     "gratuito": "sim",
     "materia": "2026-12-03-0828-rua-16-de-marco-tem-chegada-do-papai-noel-e-feira-da-16-neste-fim-de-s"
+  },
+  {
+    "nome": "Gincana de Natal com os Duendes",
+    "data_inicio": "2026-12-05",
+    "data_fim": "2026-12-05",
+    "horario": "15:00",
+    "local": "Shopping Vilarejo",
+    "gratuito": "nao_informado",
+    "materia": "2026-12-04-0517-fim-de-semana-em-petropolis-tem-jazz-atracoes-de-natal-e-cinema"
+  },
+  {
+    "nome": "Itaipava World Jazz Fest - Francesca Tandoi (Canções Italianas e Brasileiras)",
+    "data_inicio": "2026-12-05",
+    "data_fim": "2026-12-05",
+    "horario": "21:00",
+    "local": "Soberano Jazz Club, Itaipava",
+    "gratuito": "nao_informado",
+    "materia": "2026-12-04-0517-fim-de-semana-em-petropolis-tem-jazz-atracoes-de-natal-e-cinema"
   },
   {
     "nome": "Feira da 16: Natal Encantado",
