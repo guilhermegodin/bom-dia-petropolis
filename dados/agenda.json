@@ -1,14 +1,5 @@
 [
   {
-    "nome": "1º Itaipava World Jazz Fest",
-    "data_inicio": "2026-11-12",
-    "data_fim": "2026-12-05",
-    "horario": "",
-    "local": "Centro Cultural Soberano Jazz Club, Estrada União e Indústria, 11.000, Itaipava",
-    "gratuito": "nao_informado",
-    "materia": "2026-11-19-0714-confira-a-programacao-cultural-e-os-eventos-em-petropolis"
-  },
-  {
     "nome": "Exposição \"Mais Belo é o Rio que Corre\"",
     "data_inicio": "2026-11-19",
     "data_fim": "2027-02-28",
@@ -25,15 +16,6 @@
     "local": "Rua Barão de Amazonas, 85, Centro, Petrópolis",
     "gratuito": "sim",
     "materia": "2026-11-24-1708-campanha-de-natal-em-petropolis-troca-brinquedos-por-lanche-e-ingresso"
-  },
-  {
-    "nome": "Liga Petropolitana de Futevôlei - Inscrições",
-    "data_inicio": "2026-11-26",
-    "data_fim": "2026-12-05",
-    "horario": "",
-    "local": "Petrópolis",
-    "gratuito": "nao",
-    "materia": "2026-11-26-0032-inscricoes-abertas-para-a-liga-petropolitana-de-futevolei"
   },
   {
     "nome": "Natal Imperial",
@@ -60,33 +42,6 @@
     "horario": "",
     "local": "Palácio de Cristal",
     "gratuito": "sim",
-    "materia": "2026-12-04-0517-fim-de-semana-em-petropolis-tem-jazz-atracoes-de-natal-e-cinema"
-  },
-  {
-    "nome": "Chegada do Papai e da Mamãe Noel",
-    "data_inicio": "2026-12-05",
-    "data_fim": "2026-12-05",
-    "horario": "14:30",
-    "local": "Rua 16 de Março",
-    "gratuito": "sim",
-    "materia": "2026-12-03-0828-rua-16-de-marco-tem-chegada-do-papai-noel-e-feira-da-16-neste-fim-de-s"
-  },
-  {
-    "nome": "Gincana de Natal com os Duendes",
-    "data_inicio": "2026-12-05",
-    "data_fim": "2026-12-05",
-    "horario": "15:00",
-    "local": "Shopping Vilarejo",
-    "gratuito": "nao_informado",
-    "materia": "2026-12-04-0517-fim-de-semana-em-petropolis-tem-jazz-atracoes-de-natal-e-cinema"
-  },
-  {
-    "nome": "Itaipava World Jazz Fest - Francesca Tandoi (Canções Italianas e Brasileiras)",
-    "data_inicio": "2026-12-05",
-    "data_fim": "2026-12-05",
-    "horario": "21:00",
-    "local": "Soberano Jazz Club, Itaipava",
-    "gratuito": "nao_informado",
     "materia": "2026-12-04-0517-fim-de-semana-em-petropolis-tem-jazz-atracoes-de-natal-e-cinema"
   },
   {
